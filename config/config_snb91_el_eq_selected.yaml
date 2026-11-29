@@ -1,0 +1,26 @@
+tag: snb91_el_eq_selected_l500_k10_e200
+data_tag: SNB91-EL-EQ
+L: 500
+K: 10
+hidden_dims:
+- 512
+- 1024
+- 512
+BATCH_SIZE: 256
+EPOCHS: 200
+cuda_device_id: 0
+train_num: 15
+validation_dir: validation
+load_cols:
+- 1
+- 2
+disp_cols:
+- 99
+- 196
+plot_interval: 10
+save_interval: 200
+inference_checkpoint: model_epoch200.pth
+scale: true
+learning_rate: 5e-3
+delimiter: "\t"
+num_workers: 0

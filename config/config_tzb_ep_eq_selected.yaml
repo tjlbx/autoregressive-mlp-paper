@@ -1,0 +1,23 @@
+tag: tzb_ep_eq_selected_l500_k40_e200
+data_tag: TZB-EP-EQ
+L: 500
+K: 40
+hidden_dims:
+- 512
+- 1024
+- 512
+BATCH_SIZE: 2048
+EPOCHS: 200
+cuda_device_id: 0
+train_num: 160
+load_cols:
+- 0
+disp_cols:
+- 1
+plot_interval: 10
+save_interval: 200
+inference_checkpoint: model_epoch200.pth
+scale: true
+learning_rate: 0.0005
+delimiter: null
+num_workers: 0

@@ -1,0 +1,1364 @@
+{
+  "schema_version": 1,
+  "dataset": "TZB-EP-EQ",
+  "summary": {
+    "train": {
+      "records": 160,
+      "time_steps": 749922
+    },
+    "validation": {
+      "records": 7,
+      "time_steps": 26729
+    },
+    "test": {
+      "records": 25,
+      "time_steps": 136359
+    }
+  },
+  "records": [
+    {
+      "filename": "1.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/1.txt",
+      "steps": 3000,
+      "sha256": "282691aa08e285d10591358731f5e6dc7dccec7f8a59f00d6083d30e1252ac81"
+    },
+    {
+      "filename": "10.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/10.txt",
+      "steps": 3000,
+      "sha256": "c0186a40f74808a087888499c09cb34d55b5bc44d31490c7b44070d71e74f410"
+    },
+    {
+      "filename": "100.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/100.txt",
+      "steps": 2950,
+      "sha256": "34ef87089f12e89e52cb85718473cc4a337a41bf0d310e537854264b35257e1f"
+    },
+    {
+      "filename": "101.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/101.txt",
+      "steps": 4500,
+      "sha256": "89bf0a5ab3b794278eb3c8ce40e802bb641b67c58cba44f72cb254acaf03f2df"
+    },
+    {
+      "filename": "102.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/102.txt",
+      "steps": 2500,
+      "sha256": "37263220c5915363c1060c7c183869dce5f2026eb8ea938e76847e0768d3e295"
+    },
+    {
+      "filename": "103.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/103.txt",
+      "steps": 3750,
+      "sha256": "84c6b97fcddd6882f898a51c6f1bb142f141174ea4698d1f819650749a78a390"
+    },
+    {
+      "filename": "104.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/104.txt",
+      "steps": 4500,
+      "sha256": "70ef24dc2a5a1340bcdb8d73b7b49458e45af80a377b2b284f53c61a590ffb42"
+    },
+    {
+      "filename": "105.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/105.txt",
+      "steps": 3525,
+      "sha256": "1b906bf96172b05ee811a9ebcd7e6c88a42a9c680e1f2ce134a12f6160f5db6b"
+    },
+    {
+      "filename": "106.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/106.txt",
+      "steps": 3250,
+      "sha256": "41cec657038b5d5bf938a1fe4170b35a16b9d9558cd5a712c1e49878ac0d447a"
+    },
+    {
+      "filename": "107.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/107.txt",
+      "steps": 6300,
+      "sha256": "7db76630e3e45084cddf19265ae4051f8280d89f5306c8d5eb24c160d301f648"
+    },
+    {
+      "filename": "108.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/108.txt",
+      "steps": 4500,
+      "sha256": "be4a46d58a2ca0870e5831e009abf9036a2fa5d9a89b3ef145ab0d3598d5541c"
+    },
+    {
+      "filename": "109.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/109.txt",
+      "steps": 4450,
+      "sha256": "e99f188583b0a898fe5569581f5159201f06999f3d2432f6dd1693a543f812a1"
+    },
+    {
+      "filename": "11.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/11.txt",
+      "steps": 1500,
+      "sha256": "498999330bfc9c5f2f55c7ec1ae575a40df411cd562e6108fdd80f11c83a103d"
+    },
+    {
+      "filename": "110.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/110.txt",
+      "steps": 2950,
+      "sha256": "e859ffe080d61ef2d70704c04081dad46891ea10febe79a0e22f5fd4537432c3"
+    },
+    {
+      "filename": "111.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/111.txt",
+      "steps": 3250,
+      "sha256": "cb7bc32dd882869c0af898e78dc903e775a669ab888d944d32430a63f8b38da2"
+    },
+    {
+      "filename": "112.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/112.txt",
+      "steps": 4500,
+      "sha256": "b4c4c10119c37554ce046378ab52bf9a42d29563541704a8ad6d231f0b2cd3f0"
+    },
+    {
+      "filename": "113.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/113.txt",
+      "steps": 4500,
+      "sha256": "f05398b1d48cbabb85a8630e983c385bbc4b45184563116ca44f19b3eddca478"
+    },
+    {
+      "filename": "114.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/114.txt",
+      "steps": 4500,
+      "sha256": "07187f494693fb5db9e22bcb7c6539bdf5e929840b80f1820015f019aadf9bce"
+    },
+    {
+      "filename": "115.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/115.txt",
+      "steps": 3300,
+      "sha256": "2190465e8e3d9bbf0c98ecea86fadec94306ae77e1fe7831421be7f333fb847f"
+    },
+    {
+      "filename": "116.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/116.txt",
+      "steps": 3545,
+      "sha256": "d707ebca507fb729cff574316bc3bbaddc00d4276fa79c36824288d9de7091fe"
+    },
+    {
+      "filename": "117.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/117.txt",
+      "steps": 2450,
+      "sha256": "3e300389a784770bebf20170418085dad9e79aae05ee3f2196d1b7bbb7a057b1"
+    },
+    {
+      "filename": "118.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/118.txt",
+      "steps": 3650,
+      "sha256": "3d996e1449b3bd732ccb1c4f0fd93fe9116f9f98b0484b13bb59b28674840061"
+    },
+    {
+      "filename": "119.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/119.txt",
+      "steps": 4500,
+      "sha256": "63806995403b32afe7cf0379edb85089e77e671f10302930b54af68e2024a7dc"
+    },
+    {
+      "filename": "12.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/12.txt",
+      "steps": 8938,
+      "sha256": "78b9287e3f28a91e9ee312f0100d84863a4a63a7af4ffd1e9537d2d913327b69"
+    },
+    {
+      "filename": "120.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/120.txt",
+      "steps": 2135,
+      "sha256": "64071c54a073bae3beea0b9cf983962de2a92b896d12c9197419271ad550932c"
+    },
+    {
+      "filename": "121.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/121.txt",
+      "steps": 6000,
+      "sha256": "2cf5f8f4b4611118253e767ce32269fa1f39990f33e23b609decb40202d11817"
+    },
+    {
+      "filename": "122.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/122.txt",
+      "steps": 6025,
+      "sha256": "b0e2e4a70d884636095faa23383dbae39d98648597aaf45c4aa87483dbf73813"
+    },
+    {
+      "filename": "123.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/123.txt",
+      "steps": 7500,
+      "sha256": "666e3b332783fbc9bb06c9c9066a636d1992e30ec8ec4927a4033110fadc96b7"
+    },
+    {
+      "filename": "124.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/124.txt",
+      "steps": 3600,
+      "sha256": "9ff1c70a9da668fe5092f018a012e3b926a4ebd905bca6c25b8d72ee200b9c86"
+    },
+    {
+      "filename": "125.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/125.txt",
+      "steps": 1953,
+      "sha256": "dbfa884966566e1893a88dc6a6396853fa7b3de604773f6dd598058528dcc323"
+    },
+    {
+      "filename": "126.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/126.txt",
+      "steps": 6150,
+      "sha256": "aee1097ad755158c39ac2f02de701fbfdfdd779e9e9c416f6cda2da7e7cc414d"
+    },
+    {
+      "filename": "127.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/127.txt",
+      "steps": 3925,
+      "sha256": "cd5c23b6c467f3a8179a916edce91fc2b6e12e82e0c44a81fc7ba2b43809d1b2"
+    },
+    {
+      "filename": "128.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/128.txt",
+      "steps": 3750,
+      "sha256": "94ed78432fe1936b9bec0a9c261c8194c2547f12b67d8b2e8f0e9e4388076494"
+    },
+    {
+      "filename": "129.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/129.txt",
+      "steps": 3950,
+      "sha256": "00685a7a4a4bc57957412742c7c5e74c685a98ef342efb153a582eb2e0dd454b"
+    },
+    {
+      "filename": "13.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/13.txt",
+      "steps": 4150,
+      "sha256": "c50727d664c7c540e67de3f46559c45fc73c0ebe8fadb00108a7505ea5a65820"
+    },
+    {
+      "filename": "130.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/130.txt",
+      "steps": 4500,
+      "sha256": "f6ae76ee737ea0c6a60302a62ea8e900c305f56b15c2ddef5903c51a4f67c805"
+    },
+    {
+      "filename": "131.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/131.txt",
+      "steps": 1388,
+      "sha256": "1e08d6359288c73383e89a97d518ab02dfb489e7d177882f8af918601f5f798d"
+    },
+    {
+      "filename": "132.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/132.txt",
+      "steps": 4500,
+      "sha256": "b31f28a718fbdbd8e4a7d618e787906670dc0844697b0e5b43ee51fbbc154b26"
+    },
+    {
+      "filename": "133.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/133.txt",
+      "steps": 3401,
+      "sha256": "6cbe6390f83cd2ac02ebaadb053bbddc8ebd87d4e2b6c85af4d3c6e7be7db5e6"
+    },
+    {
+      "filename": "134.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/134.txt",
+      "steps": 1725,
+      "sha256": "2ed8c82d2cb124a156b79f4a4f837fae1079ea34ef7be628c45ed612517c85d0"
+    },
+    {
+      "filename": "135.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/135.txt",
+      "steps": 4750,
+      "sha256": "e4320eb96d35f68c13813a04099a3d8c05f650c7b931a4ce0622d13a452e67eb"
+    },
+    {
+      "filename": "136.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/136.txt",
+      "steps": 3152,
+      "sha256": "ec90e00552ac471aa0730521d3efa4bba92cb1940b5950b956268c130efff11f"
+    },
+    {
+      "filename": "137.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/137.txt",
+      "steps": 3800,
+      "sha256": "e78b5f5aef697efb9488265568faaea8c4572163bf1b6cdce63c9ffd85ce85a2"
+    },
+    {
+      "filename": "138.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/138.txt",
+      "steps": 976,
+      "sha256": "6b7afb7cf0cc3fae28c17d727af9657af75103a50954cc9b3136138c1c5d5745"
+    },
+    {
+      "filename": "139.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/139.txt",
+      "steps": 3523,
+      "sha256": "7cb7a8262848f2f76c85e02b9e055cdbd7a3a3ff096cefc16ec674f7e23506cf"
+    },
+    {
+      "filename": "14.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/14.txt",
+      "steps": 2500,
+      "sha256": "d774945b1710123845dea2dd0dde33f421c07397c078b2616ea6bc17a1e85c02"
+    },
+    {
+      "filename": "140.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/140.txt",
+      "steps": 2549,
+      "sha256": "419da5e34d56bb7bd2ce0ca88baa621c4c6cec6d3cd1dcd873cc5f2ebd80214f"
+    },
+    {
+      "filename": "141.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/141.txt",
+      "steps": 4450,
+      "sha256": "8edd0360e3c8323451112345433111d8ceffc9ca88a4bc5b8ab13a0e9cac00cf"
+    },
+    {
+      "filename": "142.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/142.txt",
+      "steps": 4500,
+      "sha256": "a65f90fd7db67f573ce712d7a9eac85d4f05b5f69a674f7cb4288baa5e333b2e"
+    },
+    {
+      "filename": "143.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/143.txt",
+      "steps": 8300,
+      "sha256": "62fb244305ab5d9b34d9d44fceefc422cb1ea04f98d06a4dab035fb10fe244e9"
+    },
+    {
+      "filename": "144.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/144.txt",
+      "steps": 12150,
+      "sha256": "d95e5a1342edc47a439a40a3acfd2507d877477b27ac1ce441220a6496dc45fe"
+    },
+    {
+      "filename": "145.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/145.txt",
+      "steps": 3000,
+      "sha256": "b9f944f28b2da696e46364261ee87b46bfaef28aa7f50c6a1fa4a8b271b9a4f7"
+    },
+    {
+      "filename": "146.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/146.txt",
+      "steps": 5375,
+      "sha256": "a4248940a2502d6e3c825e11ddd1db8dba267a82114baaa60d95a38169d78ed0"
+    },
+    {
+      "filename": "147.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/147.txt",
+      "steps": 2177,
+      "sha256": "934f938d65863a49d12d1ba3f35357465be704f6974ade36548eda3419d56b4c"
+    },
+    {
+      "filename": "148.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/148.txt",
+      "steps": 3000,
+      "sha256": "01145ab690f35e699879531ab61278ebeaabbeb616c13a76aedbafc8712d1212"
+    },
+    {
+      "filename": "149.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/149.txt",
+      "steps": 3000,
+      "sha256": "3bb940d6dc5f851525af23d2d9d087f1591d69669f322db5e9e07daaa0d2dc70"
+    },
+    {
+      "filename": "15.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/15.txt",
+      "steps": 1975,
+      "sha256": "70c1aff7ea5cf2276e35466d51273e1462956527cfc29fa5a6e99b835a70f37f"
+    },
+    {
+      "filename": "150.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/150.txt",
+      "steps": 4500,
+      "sha256": "4ec53d07c8f4e192f378de0dead86c18bbe82ef136945449048b1a4d181689b0"
+    },
+    {
+      "filename": "151.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/151.txt",
+      "steps": 5337,
+      "sha256": "a19796a3a1e980a2b29d998c7b826f88bbd6b0dc5f1dec6f8300409c187a62b8"
+    },
+    {
+      "filename": "152.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/152.txt",
+      "steps": 4500,
+      "sha256": "7ef96ece2139dfd2a1e63496871160600016abaf87f1044136970826dbc9e18f"
+    },
+    {
+      "filename": "153.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/153.txt",
+      "steps": 3800,
+      "sha256": "a9baad177c68defad33b0105aa627d189bfdafa48a0137e56c10f479dea26fe4"
+    },
+    {
+      "filename": "154.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/154.txt",
+      "steps": 4500,
+      "sha256": "edd4f0aed2a26af9ab4441c440e1e555e3b6f2fc06a11ac13cf77d3bb410cabc"
+    },
+    {
+      "filename": "155.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/155.txt",
+      "steps": 4625,
+      "sha256": "0d4dc2b0fd53b454a3ba780a08b42edbb4470fb82681291a0a75ee2769de2f34"
+    },
+    {
+      "filename": "156.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/156.txt",
+      "steps": 5575,
+      "sha256": "19b8f41ce89e506fc459d4dfff76a54ae5b42c529e128dd4042eb7a967990d25"
+    },
+    {
+      "filename": "157.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/157.txt",
+      "steps": 10900,
+      "sha256": "e00c593cb3f6604fae6b0c3b1ca6aa0ed55b7c10faa4588077318d97f2383a98"
+    },
+    {
+      "filename": "158.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/158.txt",
+      "steps": 2600,
+      "sha256": "111e7d6ce3e2cd610d3f3bffaea2f95dc9a6cad3cdd7b27d7f795555b2bed72e"
+    },
+    {
+      "filename": "159.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/159.txt",
+      "steps": 3750,
+      "sha256": "4e92b3d6d5f8669d853f1f14cacdc745202369d96c20454518550e06bd7b5bc5"
+    },
+    {
+      "filename": "16.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/16.txt",
+      "steps": 9700,
+      "sha256": "d5b2361f37e91fbb125f0271ebf48c2265897965f593885c3b89622922429566"
+    },
+    {
+      "filename": "160.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/160.txt",
+      "steps": 8700,
+      "sha256": "18d01f92291141c17c7115268d0760e6d6c053e9be883a31566b75462e9c6f6f"
+    },
+    {
+      "filename": "161.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/161.txt",
+      "steps": 4500,
+      "sha256": "6b7427e9c3fb35050a4b308a2a3b257f9f6b0aed5eac8b24e3be95384f53b3ae"
+    },
+    {
+      "filename": "162.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/162.txt",
+      "steps": 6464,
+      "sha256": "0afd5aec9955801a269caeeceba3b30e35d525da92698a4c50c67ac4b8739918"
+    },
+    {
+      "filename": "163.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/163.txt",
+      "steps": 3000,
+      "sha256": "d5fd2e03fefb3564e7005a07bfcc58b06862d900f25b01e50584b77c44ca8d8d"
+    },
+    {
+      "filename": "164.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/164.txt",
+      "steps": 1500,
+      "sha256": "e334f1e5181d04a516a8c7f846d54d7a1122d1596488bdb4b530a5bfa18cc0e6"
+    },
+    {
+      "filename": "165.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/165.txt",
+      "steps": 7500,
+      "sha256": "87daadd1c7be8224388cba5014e6bdfcf70d5544f9a72ff08936c48cf63550ce"
+    },
+    {
+      "filename": "166.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/166.txt",
+      "steps": 9850,
+      "sha256": "ced1e0dd141199fb293591c40cf7ee4f21e22ca6873715723434819461a8171f"
+    },
+    {
+      "filename": "167.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/167.txt",
+      "steps": 11900,
+      "sha256": "b641b8a28ad3378210c2d72bc62474b74039785d2d384987fe5ac230f1c4616e"
+    },
+    {
+      "filename": "168.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/168.txt",
+      "steps": 2313,
+      "sha256": "06cd950ddd79ecc1246e5b6242caba9cb49f4049bd21b647f7c7cdd660c881be"
+    },
+    {
+      "filename": "169.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/169.txt",
+      "steps": 13063,
+      "sha256": "4fbdd9b758f98a5dbc21c20466d949237866da73bfe39dcee4bee2ac143fb319"
+    },
+    {
+      "filename": "17.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/17.txt",
+      "steps": 7500,
+      "sha256": "a4085d0e131ac4f91bfe4b7a4904cf18335370f8236bddf5b35a6ae8e27caf0b"
+    },
+    {
+      "filename": "170.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/170.txt",
+      "steps": 2900,
+      "sha256": "1790b4f05002cb67b7bb5983ee69a36977840d8fe458ae3ee954c2cfcfeaf228"
+    },
+    {
+      "filename": "171.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/171.txt",
+      "steps": 2600,
+      "sha256": "a4f19a58837488e503a8ba113b90c883388c0ab98324f725578d77ae7b1689eb"
+    },
+    {
+      "filename": "172.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/172.txt",
+      "steps": 4063,
+      "sha256": "8da6730eec15eba37bd0a94de0a77747b65153920933f2ccf331ffbddabb6c88"
+    },
+    {
+      "filename": "173.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/173.txt",
+      "steps": 4500,
+      "sha256": "a2ae20997f52e48f293f71e02a78bfe1f13dd243e2bf817c2e9da7ff2dead6e3"
+    },
+    {
+      "filename": "174.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/174.txt",
+      "steps": 6950,
+      "sha256": "a18aa51b03936d850d8fac614004b76c628dc2615de0ac7d7e392998e1f98cff"
+    },
+    {
+      "filename": "175.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/175.txt",
+      "steps": 6000,
+      "sha256": "194f3d473baeb15e7e1f09d90f15bc400fb407bd540de9e3e4c0297aad28b410"
+    },
+    {
+      "filename": "176.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/176.txt",
+      "steps": 7850,
+      "sha256": "df9488df76f413c185a1d89977cbb5c9115a50f340ed497bdb5cb8208011ff78"
+    },
+    {
+      "filename": "177.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/177.txt",
+      "steps": 5833,
+      "sha256": "693949e1092373f8b506e156d5a7c03fe78ae8b4a72e70ef321d3e908962886a"
+    },
+    {
+      "filename": "18.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/18.txt",
+      "steps": 6928,
+      "sha256": "c6acffd051f1be932b79457033beb699b66941a60bbb0275e2d6429a8bee0e26"
+    },
+    {
+      "filename": "19.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/19.txt",
+      "steps": 3000,
+      "sha256": "58e40b7b6be08d4b84e17aaca566eef4b2d7ac8960200118723f36cb92d71531"
+    },
+    {
+      "filename": "2.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/2.txt",
+      "steps": 3750,
+      "sha256": "53ac13c420937691f423488eaa4b326f0dd95941031d5b7976dae82361c749b3"
+    },
+    {
+      "filename": "20.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/20.txt",
+      "steps": 2950,
+      "sha256": "4d78204f658bb69115bd8b71e7086582e5fb459309f492aa5be29677038099ea"
+    },
+    {
+      "filename": "3.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/3.txt",
+      "steps": 5375,
+      "sha256": "c18bc5d191a7700fec889707b6847d75b868e197c6cc07ca1421f71ca2aa6187"
+    },
+    {
+      "filename": "31.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/31.txt",
+      "steps": 2695,
+      "sha256": "bd6be39f8c6042d8b59b49d98bba6f8904c7329e60d416bb02d53b1f5eb17162"
+    },
+    {
+      "filename": "32.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/32.txt",
+      "steps": 10600,
+      "sha256": "9a85f00baf088ed7f1a83cce7906cca733c9326d9e6fda7c918ffbf315ebec87"
+    },
+    {
+      "filename": "33.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/33.txt",
+      "steps": 1875,
+      "sha256": "b960ac06cff34da7789f382bd4e1824f7fafb4ecf30a4e5c15fdbb35607bfe0a"
+    },
+    {
+      "filename": "34.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/34.txt",
+      "steps": 7200,
+      "sha256": "958eeb4bfbdcf5d26a8fc46576fc44836fc86c4e6e2e561bc48cde4d66504a66"
+    },
+    {
+      "filename": "35.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/35.txt",
+      "steps": 1313,
+      "sha256": "d87cb45c0ed5dfb169318fd0f15a382ff9d632aaff085d70324eb8c6311ec707"
+    },
+    {
+      "filename": "36.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/36.txt",
+      "steps": 6850,
+      "sha256": "daf1b0d6e747cc66540cad374039a9d20a4754b8d09940e859b9a13f7b937389"
+    },
+    {
+      "filename": "37.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/37.txt",
+      "steps": 3617,
+      "sha256": "84aef4b3495540b572cde519c01673a8aaf9ab1d9d64204dfba5d03ceebd3687"
+    },
+    {
+      "filename": "38.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/38.txt",
+      "steps": 3960,
+      "sha256": "7e4d942440eb8c80a3a94f7849699e0b72a5e976315ac5f00091e56de54f2fa1"
+    },
+    {
+      "filename": "39.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/39.txt",
+      "steps": 7543,
+      "sha256": "ff4960bf2dadead5530f606dfca6c0ae10847669b67d35bbd4e08e203569b582"
+    },
+    {
+      "filename": "4.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/4.txt",
+      "steps": 3000,
+      "sha256": "241dceeefb232ff0622b210126462dc390053096cb03812f364b615fecae9a9f"
+    },
+    {
+      "filename": "40.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/40.txt",
+      "steps": 3700,
+      "sha256": "e32463d649a12c9398e1c7d84ba8e2e9fbde33144c9524eae84d6a980dcf9caa"
+    },
+    {
+      "filename": "41.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/41.txt",
+      "steps": 1500,
+      "sha256": "2f6e2749b91115acb177e2e486ed7348fbe77d2d30c864642311f81901fc53fc"
+    },
+    {
+      "filename": "42.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/42.txt",
+      "steps": 3750,
+      "sha256": "390d3b0664f126257569680c44250c8ae02aa93081958d86e2583f69abd6a32d"
+    },
+    {
+      "filename": "43.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/43.txt",
+      "steps": 6000,
+      "sha256": "955b8fb13916f9b857ca1bbbfcba619db21f67b8ebef228676539db32152ad52"
+    },
+    {
+      "filename": "44.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/44.txt",
+      "steps": 4500,
+      "sha256": "5efeab50c9b46df6273784af72e6506b9ac25d0bdba448f9cc165a425972b71c"
+    },
+    {
+      "filename": "45.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/45.txt",
+      "steps": 1282,
+      "sha256": "4fab4e44f8dfab1c2607a0166708780fb1959f8c0c513991cef36d15e00034ce"
+    },
+    {
+      "filename": "46.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/46.txt",
+      "steps": 6950,
+      "sha256": "2b2bd2d966889fdf57ad1c9b6b55954190ebc26ab5deb3d856ba67839dff939d"
+    },
+    {
+      "filename": "47.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/47.txt",
+      "steps": 4375,
+      "sha256": "ae9b5c3ab373decacfd990cc5c0ecad27fd379cc9a8efd7a118dde748cb34e08"
+    },
+    {
+      "filename": "48.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/48.txt",
+      "steps": 7604,
+      "sha256": "5fb4853f98560a3ab425ef150954dd1c80b2ec61f7dced8fee5828db6517a206"
+    },
+    {
+      "filename": "49.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/49.txt",
+      "steps": 7900,
+      "sha256": "0dddced799c53522ca8fd52335673eebc47aaef0c33e9eb8869056f1fa48d586"
+    },
+    {
+      "filename": "5.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/5.txt",
+      "steps": 1875,
+      "sha256": "641a99901ce7002de9ea454b8469f3c132c5a4ff7b826606aef3050dfd75b03c"
+    },
+    {
+      "filename": "50.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/50.txt",
+      "steps": 2632,
+      "sha256": "824a4b2ba061ba768cd7750e1a85f5717f4a8045bf243370e18120a354c0ac43"
+    },
+    {
+      "filename": "51.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/51.txt",
+      "steps": 4500,
+      "sha256": "4e2fc8fb13e7b97448898141aeb68d16ff8db9f372c3567274076a90427b133d"
+    },
+    {
+      "filename": "52.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/52.txt",
+      "steps": 9850,
+      "sha256": "3fd7ee1c2a181b4d9e872606ace347b61735ca78d9b28ff41bc8fbb61e2be3af"
+    },
+    {
+      "filename": "53.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/53.txt",
+      "steps": 1951,
+      "sha256": "792d6e674e27bc2df14ff0efd9c877c02b0ab298fc91bbf69c5f42a9de84c4d3"
+    },
+    {
+      "filename": "54.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/54.txt",
+      "steps": 3425,
+      "sha256": "bfca7e00b318b97ea184ef34fe09de34dada571623bc53d89d5e2686597d1eb1"
+    },
+    {
+      "filename": "55.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/55.txt",
+      "steps": 6900,
+      "sha256": "78e8ed6083ff7d87f7c02d7f8eac601b023419a3f69b4ad462caf4189e12d839"
+    },
+    {
+      "filename": "56.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/56.txt",
+      "steps": 4500,
+      "sha256": "0edfb5b5d1bf52a3eaccff76111b60b224d6b32ebc12ad2fc80a4c55bb3d5f4c"
+    },
+    {
+      "filename": "57.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/57.txt",
+      "steps": 7500,
+      "sha256": "e4597e1565f8f3c4a7bb8db128bdf516888c1a42088a7ecbb907be39eba631a2"
+    },
+    {
+      "filename": "58.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/58.txt",
+      "steps": 2624,
+      "sha256": "8d613144e2fa216171a6102f662e30214360aa7eb31d8ed49a8832367e6a23e4"
+    },
+    {
+      "filename": "59.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/59.txt",
+      "steps": 6600,
+      "sha256": "13c0d08181850dd7557386ab0ff7189d7910c54230068ed063177e1d31e8d055"
+    },
+    {
+      "filename": "6.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/6.txt",
+      "steps": 3000,
+      "sha256": "3eedbd31c83ba42d3b61a28bc30c71e1a88e85d12233b92959940f0ad9665191"
+    },
+    {
+      "filename": "60.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/60.txt",
+      "steps": 3813,
+      "sha256": "44c1d4e0d428547579a829756ebe51db4459cc811a3b799c911d1e354baff91f"
+    },
+    {
+      "filename": "61.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/61.txt",
+      "steps": 3351,
+      "sha256": "42285e1d248a51728491934b772cc1bfc1e5a2df426a53dd0ca50331cb8f67bc"
+    },
+    {
+      "filename": "62.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/62.txt",
+      "steps": 6912,
+      "sha256": "efa4fce44a7a7be7bb23709012f1d2c2530b85c60109bc3b20113c7a8b16944b"
+    },
+    {
+      "filename": "63.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/63.txt",
+      "steps": 9000,
+      "sha256": "3aa8bfd45814e5c1c6a4b872bea888acb5ad38742b947f2a59847847ac8b1af1"
+    },
+    {
+      "filename": "64.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/64.txt",
+      "steps": 12000,
+      "sha256": "1c6027f6eab9cec5e81066bc8c5851eadeb5aaff1629d4570976bb32f7be30e9"
+    },
+    {
+      "filename": "65.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/65.txt",
+      "steps": 3750,
+      "sha256": "c80663293dca2d8d03da8ec98a9d05926a514410ac1905eb513039709f1f6b43"
+    },
+    {
+      "filename": "66.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/66.txt",
+      "steps": 5300,
+      "sha256": "c6ef5017d5a8d9c642e32ac43fe65bd3b390b3cdcea81c182627b0c77c90821d"
+    },
+    {
+      "filename": "67.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/67.txt",
+      "steps": 6000,
+      "sha256": "3cc1f67ecfd8a799b47c4ffe93884f40a573ad63843449bab8e0775e44bd6d0c"
+    },
+    {
+      "filename": "68.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/68.txt",
+      "steps": 6900,
+      "sha256": "ce62575f048b2d9c46ba66c45afdcceae1b3afcafe8556428da7115205daf2a2"
+    },
+    {
+      "filename": "69.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/69.txt",
+      "steps": 2450,
+      "sha256": "405fee88f0bbc1402adf08507dfc6bca9b738511330b68e48463bf560a32cf43"
+    },
+    {
+      "filename": "7.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/7.txt",
+      "steps": 2425,
+      "sha256": "b2214acb6b91103ba6b96d671b49bdc1d3fa59ffa34414949bd00e0c1cf39558"
+    },
+    {
+      "filename": "70.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/70.txt",
+      "steps": 4500,
+      "sha256": "1fa333971bd4d18b1e19c8a83fd842eb09dc746f1ef1aa87f392a75b63f15901"
+    },
+    {
+      "filename": "71.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/71.txt",
+      "steps": 2420,
+      "sha256": "9bff4af169970ecb043c210355c2130f837e09da0b6e5ba5993d7e0eff78c8b1"
+    },
+    {
+      "filename": "72.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/72.txt",
+      "steps": 4150,
+      "sha256": "ea9f61c660e09decd23ab86f9d8c436d45e6598787ec4e4811a610fcace98089"
+    },
+    {
+      "filename": "73.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/73.txt",
+      "steps": 3392,
+      "sha256": "2928e9bd52b2eb7d8b3d8da4de4b0c6e29b010a65fab006b9fea4a55a65bca68"
+    },
+    {
+      "filename": "74.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/74.txt",
+      "steps": 2850,
+      "sha256": "6c29d32464c06a6766721797af2b282334fed49af8377331f17fe12dbf1f645a"
+    },
+    {
+      "filename": "75.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/75.txt",
+      "steps": 7300,
+      "sha256": "1f0d09a3f6e813b094faf11e77c7c73f6ec6366cfe477a5db5e5ac98ada96704"
+    },
+    {
+      "filename": "76.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/76.txt",
+      "steps": 500,
+      "sha256": "40f05103beb5845b2ed93f163ed18f4acfeb5b21d17e34034d435ce99431c0d5"
+    },
+    {
+      "filename": "77.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/77.txt",
+      "steps": 6203,
+      "sha256": "3f0c135218f237ba9037c50b2705368f8b00be145697f45889e4d2a87691f505"
+    },
+    {
+      "filename": "78.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/78.txt",
+      "steps": 1500,
+      "sha256": "17e6aa1610a44b277d07b1251508aa0a1bb882ed35ebb5b036da87637416821a"
+    },
+    {
+      "filename": "79.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/79.txt",
+      "steps": 6000,
+      "sha256": "b67b2a92a490aa88dba140fdd413aa5a3da35459c5fb7c0a497fe68fff000ad6"
+    },
+    {
+      "filename": "8.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/8.txt",
+      "steps": 4500,
+      "sha256": "da58fef62a04457dda30ba220e8fe754d8be2a5004ad8aa031d3a33e540bfc1c"
+    },
+    {
+      "filename": "80.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/80.txt",
+      "steps": 1800,
+      "sha256": "5ea92a73f407950a2797e1a2a1b22bdd73e3954f709a56633df88ddd57ce7de4"
+    },
+    {
+      "filename": "81.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/81.txt",
+      "steps": 8700,
+      "sha256": "a4acf81d791d3adffd33369243be715560b9f09eb4ae5fc33fe150bcbe6b0ff7"
+    },
+    {
+      "filename": "82.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/82.txt",
+      "steps": 4500,
+      "sha256": "f4f737a7d5a29b92d0a3ab27baea5debe5ab7f143cd27113c8787e8146ae55da"
+    },
+    {
+      "filename": "83.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/83.txt",
+      "steps": 1550,
+      "sha256": "982850278af8a3c6138e4acf58214862974a2f1b4648333a22be16748b8955e2"
+    },
+    {
+      "filename": "84.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/84.txt",
+      "steps": 7950,
+      "sha256": "12425b3083425339cd0e9bfd791ad10149d8337232181fee1b8a0ea9399b4458"
+    },
+    {
+      "filename": "85.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/85.txt",
+      "steps": 8000,
+      "sha256": "81975185b62d02623481220d332fdae0113f63dc5a43506e33a48f7817eab45e"
+    },
+    {
+      "filename": "86.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/86.txt",
+      "steps": 3163,
+      "sha256": "1b5407bfa63b5776b27492df8830c087a004410afc1dcbd9b7457bb4f7d23741"
+    },
+    {
+      "filename": "87.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/87.txt",
+      "steps": 1800,
+      "sha256": "5db62821264d13bd1171d3d060c5ba884f162c84b89e6659f5af9e146c1013dd"
+    },
+    {
+      "filename": "88.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/88.txt",
+      "steps": 4500,
+      "sha256": "bc8e3b88fc7e7a5e3f004f3c9015007cfa0707a47649e28acbcb7bff2b06c6d2"
+    },
+    {
+      "filename": "89.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/89.txt",
+      "steps": 2434,
+      "sha256": "fb03bc52bc2f88b57e9c63dc368f48c8a7c7842e1cf7ce69927e14d3c909c8f9"
+    },
+    {
+      "filename": "9.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/9.txt",
+      "steps": 3450,
+      "sha256": "8fed4db6588dd5095519844e4f71bc553f06f31e00a794e5177c4d65ca7fa963"
+    },
+    {
+      "filename": "90.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/90.txt",
+      "steps": 9375,
+      "sha256": "d8a78a0cb3ecb95741258e52d843423ef1cd192eb91735fb87bea70ffa3a024d"
+    },
+    {
+      "filename": "91.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/91.txt",
+      "steps": 6500,
+      "sha256": "e7675aa4a432aafa9e03bb9506fc9f880b4006f3a113c40e18b25639325eec95"
+    },
+    {
+      "filename": "92.txt",
+      "split": "train",
+      "path": "data/TZB-EP-EQ/train/92.txt",
+      "steps": 3000,
+      "sha256": "4029e771b780c3c91db967fe705198e171f84f4be3e4f0adff0321eab61bf07f"
+    },
+    {
+      "filename": "93.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/93.txt",
+      "steps": 1954,
+      "sha256": "774b2a2d3d32795960ede6f6943b075faefc63efb8528de77ef4aadcdbee6fd8"
+    },
+    {
+      "filename": "94.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/94.txt",
+      "steps": 3000,
+      "sha256": "bef71073e52ed7576189f2705c72ffc4b0e5ceba0dac30172a4e499be38d4ae6"
+    },
+    {
+      "filename": "95.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/95.txt",
+      "steps": 2575,
+      "sha256": "ec0c575ae6c403027260db47e1da17001a429bcf653dfe17b585505aee54237d"
+    },
+    {
+      "filename": "96.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/96.txt",
+      "steps": 2000,
+      "sha256": "bb1bf7e6553261c5aed558016f4501d09068e3e0dd8cab51bcd1b90312485360"
+    },
+    {
+      "filename": "97.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/97.txt",
+      "steps": 6000,
+      "sha256": "6eca54c3b8553a1eb6bd7e3892e4a373e8606a2b2711cf1ae131cd79227da0aa"
+    },
+    {
+      "filename": "98.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/98.txt",
+      "steps": 7600,
+      "sha256": "4973de6e46f8a32569674c6cf78704f5f32bf608bbed69b11b7d6c5872102ec5"
+    },
+    {
+      "filename": "99.txt",
+      "split": "validation",
+      "path": "data/TZB-EP-EQ/train/99.txt",
+      "steps": 3600,
+      "sha256": "d8d13051a1837e72365ad50d8ed588e45813f50c654cf5cdae92ce26fb65a1d8"
+    },
+    {
+      "filename": "1.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/1.txt",
+      "steps": 9375,
+      "sha256": "f09afbff5d4297086fd11678184cb1bc5180a57456b9bf4ff0957ec09fea7430"
+    },
+    {
+      "filename": "10.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/10.txt",
+      "steps": 7850,
+      "sha256": "cb27449e90c422eeaa1b05e9ac6d274542aa4d5cfb9196f31a53a6f4410b4741"
+    },
+    {
+      "filename": "11.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/11.txt",
+      "steps": 2048,
+      "sha256": "1b2b3c78d2b7f91fc389afc712693feef701cf9ed9812bdc6d52ab07e008d1fc"
+    },
+    {
+      "filename": "12.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/12.txt",
+      "steps": 1500,
+      "sha256": "a8bb76446c12924a57b564c69d0d83e428b8cbcf8a4189bad868041076ecf700"
+    },
+    {
+      "filename": "13.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/13.txt",
+      "steps": 4000,
+      "sha256": "a250b595b0e3451f77c6f274d32fdd2738a71cc855ff6284a7b915f4bd560e6c"
+    },
+    {
+      "filename": "17.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/17.txt",
+      "steps": 3475,
+      "sha256": "31f3ef8b1cca854b7ba168bd4fb9e3b93ebe057ef0d9ffd965cf61fa0dc3491e"
+    },
+    {
+      "filename": "2.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/2.txt",
+      "steps": 2750,
+      "sha256": "7d2a03f74224bc80c60d046aa3377414168305014de0db5688e189169acd28a0"
+    },
+    {
+      "filename": "20.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/20.txt",
+      "steps": 751,
+      "sha256": "f406c4399f37277304a6629fc60413723e049547c007baac6a6e3ca7029fbcb6"
+    },
+    {
+      "filename": "21.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/21.txt",
+      "steps": 6500,
+      "sha256": "8c87c3b299df6d8c113ef262778da771c129633499aaad09e84c13225f16a0a1"
+    },
+    {
+      "filename": "22.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/22.txt",
+      "steps": 6000,
+      "sha256": "eb6d9f25696a261f113079b51f3ba0964195b671e83b9e94089755d07019a740"
+    },
+    {
+      "filename": "23.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/23.txt",
+      "steps": 7400,
+      "sha256": "4917b5c340941bc4def9b39f7acc2b18be4ac42f01e43a77a72032ba72a54b49"
+    },
+    {
+      "filename": "24.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/24.txt",
+      "steps": 3200,
+      "sha256": "c079c9cf662bec40f5154498afb6007aa9b437053c1dd6e4cce83a866646140b"
+    },
+    {
+      "filename": "25.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/25.txt",
+      "steps": 3827,
+      "sha256": "cb0c0bc75a40382e0c80ede16737e7469b112a4f6c8a7dbe5d7afc92ee415e36"
+    },
+    {
+      "filename": "26.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/26.txt",
+      "steps": 7800,
+      "sha256": "2aec7826b8309ef441b0069bc4a777fff10c2c7b06f2d04ab4ee07f72966dffb"
+    },
+    {
+      "filename": "27.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/27.txt",
+      "steps": 5000,
+      "sha256": "ae3daa67f88a5deedb174541185ebce3b081d497c37ae971385d8a6fa88b29de"
+    },
+    {
+      "filename": "28.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/28.txt",
+      "steps": 5331,
+      "sha256": "c5e685f65cd56ade1e8c0b99eff0d597a887d6bb0fc63202be13cd0c8fb68494"
+    },
+    {
+      "filename": "29.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/29.txt",
+      "steps": 3000,
+      "sha256": "a56f320392ca78e9c9515215944d6d627823d250c61549393c4f85fea8f5162f"
+    },
+    {
+      "filename": "3.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/3.txt",
+      "steps": 1502,
+      "sha256": "7b9e14fc187c8845d73e19e5a7abec9cc791eb32147956fa7986f2c13f39c060"
+    },
+    {
+      "filename": "30.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/30.txt",
+      "steps": 8800,
+      "sha256": "0c0eb51d982b8303096224c95a2ae7b261c7113a707e6eb9406784b7f2b85f9e"
+    },
+    {
+      "filename": "4.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/4.txt",
+      "steps": 4475,
+      "sha256": "08dcd9272315770e91398ece58cea45e6277cc84f2ca45be36e6856af4bf157c"
+    },
+    {
+      "filename": "5.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/5.txt",
+      "steps": 2850,
+      "sha256": "7df7fe15d39dc2abf5eae3dd2fbccc7fd3f393c601bb9eee377ba946c50f06d5"
+    },
+    {
+      "filename": "6.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/6.txt",
+      "steps": 9400,
+      "sha256": "43996b35415816e1ffc4ddae133a9ebbe4eb8bba788e930dc6f37af2d3e4fe76"
+    },
+    {
+      "filename": "7.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/7.txt",
+      "steps": 9375,
+      "sha256": "e296ab5bbce1e9fd46fb40efa805b18a78b11312eece889c72d067b17ac1eefb"
+    },
+    {
+      "filename": "8.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/8.txt",
+      "steps": 12650,
+      "sha256": "c89719a6f1c46b64396acb1becaec64b4c79046505822d4faaa91867fc1e0180"
+    },
+    {
+      "filename": "9.txt",
+      "split": "test",
+      "path": "data/TZB-EP-EQ/test/9.txt",
+      "steps": 7500,
+      "sha256": "7c36460e55852789c59ab67f9f27bc1d9963c801542a04d8a607587f618de8b4"
+    }
+  ]
+}

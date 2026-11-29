@@ -1,0 +1,1420 @@
+{
+  "schema_version": 1,
+  "dataset": "TUL-EP-EQ",
+  "summary": {
+    "train": {
+      "records": 160,
+      "time_steps": 805920
+    },
+    "validation": {
+      "records": 10,
+      "time_steps": 30729
+    },
+    "test": {
+      "records": 30,
+      "time_steps": 107053
+    }
+  },
+  "records": [
+    {
+      "filename": "processed_Job-tushuguan@AW1.1_1.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@AW1.1_1.txt",
+      "steps": 3545,
+      "sha256": "ab6693e71e5f0e7770b226a78e03a748c3694a773d19d329e8868ae15efb6d94"
+    },
+    {
+      "filename": "processed_Job-tushuguan@AW1.1_2.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@AW1.1_2.txt",
+      "steps": 1800,
+      "sha256": "f3bea996b05e17da0fb51f459281163f5f39d0937cb321fe7645c6c2f3a7d372"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00054.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00054.txt",
+      "steps": 1282,
+      "sha256": "cb8ff0a00ed1fa64e424cde3ef3f253ea4e51ef51417e647f26a1875246547fb"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00074.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00074.txt",
+      "steps": 1800,
+      "sha256": "4c36bdc86a5d697263fc33f9ee5241d6054aa7c4603afbbf791899c9ad8a651e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00076.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00076.txt",
+      "steps": 1313,
+      "sha256": "863423dc83ee3a614a4586f686e2727b824d349cb121907ed43cfbed3259132f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00084.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00084.txt",
+      "steps": 1388,
+      "sha256": "5307b0cd14884754a5e646c145a557729e6645a118578bbc755ab648febefb86"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00086.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00086.txt",
+      "steps": 2624,
+      "sha256": "017b6512ab8c949023ba64eaea40f968fc4ce5ee43bbc7b26e8e81a784a1c60d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00175.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00175.txt",
+      "steps": 1954,
+      "sha256": "2a5525c58d7cd4896af0c9be92df5215fb3794bd1f10665c529e75b61e82d894"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00740.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00740.txt",
+      "steps": 1953,
+      "sha256": "8a41b879d770dfa0a50b13337e2835707909992c17dd3bf891ef369d26f390a5"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00827.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00827.txt",
+      "steps": 550,
+      "sha256": "c20b92cc5053ee6ae6fe2877da62603b9de7172b76487a5defe94e0cc76f71f4"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00838.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00838.txt",
+      "steps": 500,
+      "sha256": "61c081f275eefd2af6a0e78ea1bc34fc4824393718fda11d899578304b50c23e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00839.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00839.txt",
+      "steps": 2420,
+      "sha256": "faac47dcef830e3b3ac958b643372980b220f15f505b03cea943b8851b5dd159"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00847.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00847.txt",
+      "steps": 2313,
+      "sha256": "a81c0ef1ca4a9c4515a5a49cae876c8843324debcc9a24b76e53893225b3629e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00871.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00871.txt",
+      "steps": 2135,
+      "sha256": "8da809a39078e171566608bca713724b58e25367821236d26482021f438dc94f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00874.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00874.txt",
+      "steps": 2632,
+      "sha256": "edd3db4d86de0c7f2fe5bb988280f2e67c18dc04895436b9565098444f67c16f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00877.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00877.txt",
+      "steps": 2570,
+      "sha256": "7e609d09da8a63a6c480f72456cd60ea396f34b158a0f6d66ae873f8cc95a4a7"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00878.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00878.txt",
+      "steps": 2549,
+      "sha256": "9f106475f3a2aa0f0d53d56e73534b2baa1d9885275873945adf52b5fc9c765a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00893.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00893.txt",
+      "steps": 2177,
+      "sha256": "92d33baad1562f546a96ea02fa84f41388671ceac8503b9ad2fd6d2b23574e8e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA00900.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA00900.txt",
+      "steps": 550,
+      "sha256": "796a637c366aa4e863a74333d5d1ebc1176139c2b40f31a24a88a2b2392f984e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01155.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01155.txt",
+      "steps": 6928,
+      "sha256": "e0dcefd63e23f5416ce45ac16abdab74c11e506779d0410b1b52e10704d39d33"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01163.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01163.txt",
+      "steps": 5331,
+      "sha256": "ed0416e72bdb6eb63443df24bad3357c987f01c0dd7de631fde25f90d1e30171"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01181.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01181.txt",
+      "steps": 9375,
+      "sha256": "c5766d42c4017df7be07121359d88496ab1f737f1d3436507ef700b6a993972d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01188.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01188.txt",
+      "steps": 9375,
+      "sha256": "f77e1974a53351412fdec816cb5a1b89776eb7411db95f9784b44ace2526f420"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01216.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01216.txt",
+      "steps": 4500,
+      "sha256": "a776b43077dcd82211ab8774e5a200b90c8cfcddb92caf4973c5b9558d32085a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01223.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01223.txt",
+      "steps": 13063,
+      "sha256": "0a1ea03ccb9989d3301b4cc5f89d7108e6139776bb910c7faf0a101e31b62719"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01273.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01273.txt",
+      "steps": 4500,
+      "sha256": "efcb42c72c5bb763e10d8592d0f193eac666289cf54418f9c8009c52b7112e75"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01322.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01322.txt",
+      "steps": 4750,
+      "sha256": "d43bbadd637df23ca0aa169a4ef885f707340eeb7907f909658ded7f24b476ef"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01340.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01340.txt",
+      "steps": 3351,
+      "sha256": "ecace8f482d4c44879a78731c7a083b95b07da4a9647e38f000340c9e28d8b25"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01429.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01429.txt",
+      "steps": 4450,
+      "sha256": "5c1727437217571d2425904577dbce31e0df594ad74955b7a0b024c651dee6f5"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01585.txt",
+      "split": "test",
+      "path": "data/TUL-EP-EQ/test/processed_Job-tushuguan@NGA01585.txt",
+      "steps": 5375,
+      "sha256": "5ca8dd4d8b59abe648e7d2d028b6f8f43c059dc54444adf799026db3c6a63505"
+    },
+    {
+      "filename": "processed_Job-tushuguan@AW0.9_1.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@AW0.9_1.txt",
+      "steps": 3250,
+      "sha256": "1e3385fb1e81d5eca362bb300ce6bf3e6ab71767634cef6c70481eb74d872f7b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01443.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01443.txt",
+      "steps": 3401,
+      "sha256": "fdbff018b6235df76ff9527c30bedb4e7429b73881c3b2eab06a3e1c4c44c97b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01471.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01471.txt",
+      "steps": 4500,
+      "sha256": "695067707b80676492036958aea35e093e59cb6f4334f2bfba28dca4da2a7a02"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01475.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01475.txt",
+      "steps": 4500,
+      "sha256": "d00ffb2cb8e2486c7a5c66f58cafed1ad65a419c265d8f5c52e9c4e4a567bd4a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01488.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01488.txt",
+      "steps": 4500,
+      "sha256": "eb7e41d2748faa527bf5a540b77e58f500714b1c63ff4a50381b060e2573b41a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01490.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01490.txt",
+      "steps": 4500,
+      "sha256": "9be5aaf9a46ca73d5a5cb1e6f8488149e2f3bc672b1ae39b8c3eb90c6a88dfef"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01491.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01491.txt",
+      "steps": 4500,
+      "sha256": "3640ae2d4135ed5377410d6652b8397873ff0a56b66f8dd5e7ea15f93fcce3d1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01494.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01494.txt",
+      "steps": 4500,
+      "sha256": "d8dcb1c266b3393ba299da34565bc7c6d37c12891a3bd1033ea5248ac7a94258"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01496.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01496.txt",
+      "steps": 4500,
+      "sha256": "12cd761743bb6b721ceacc61b52ee83704fdf3656507b80e94233ddbd9af884f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01497.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01497.txt",
+      "steps": 4500,
+      "sha256": "c22b177fee237cea1125348e501034194015a522a68f00b05fcb2baa34930958"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01500.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01500.txt",
+      "steps": 4500,
+      "sha256": "8f323ec535ee16073d7cb565dd54f8267abc3f13d734f4b727ff37dd795a77d8"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01501.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01501.txt",
+      "steps": 4500,
+      "sha256": "e745cfd59b7faf4a882941d093e00e6a0a400ecd40391e4f65be94cadc03a4cf"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01503.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01503.txt",
+      "steps": 4500,
+      "sha256": "9f8cfcde7f13ed75402a7f9a62adfce99615dd938f475a32c81ac0c68c275b17"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01505.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01505.txt",
+      "steps": 4500,
+      "sha256": "a73128e3d4097ec117533d8dfe05df8786a0cc7a33adab51b76f370e12ad37f0"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01515.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01515.txt",
+      "steps": 4500,
+      "sha256": "0b4f7787208154ed72a5d7690447bab41516888288dad3fc1973c1e425c3d2e2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01527.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01527.txt",
+      "steps": 4500,
+      "sha256": "fc2a4587aed738c0b298564d880fabdd9abd26ac968050b55895fc258185e38f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01528.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01528.txt",
+      "steps": 2450,
+      "sha256": "fc5c8cf32366eee4c2c4cf190ebbbd4b0724c13725e27b650fd49f7c80f1c882"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01531.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01531.txt",
+      "steps": 4500,
+      "sha256": "1a5e38e55dfd168d2e0ec923e021e62a93f9ddf134f42f8003fdbfc27b913234"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01533.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01533.txt",
+      "steps": 4500,
+      "sha256": "d85d252be28b8d3aa0d25ed828bf0fd7d58294a1c4b98b9440af98d6d3c97210"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01541.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01541.txt",
+      "steps": 4500,
+      "sha256": "c947b2b7b5f9ac76a6d17fe35f151d77d6104fb58edabe905e0c5887530177b6"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01545.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01545.txt",
+      "steps": 4500,
+      "sha256": "56e269c7fc0a1baf563db67a90ec38ce7dd9eeff8c516b13dde69548e136e2eb"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01546.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01546.txt",
+      "steps": 4500,
+      "sha256": "9ae115c30894857643501c461ed5e336d21baeaf87fec549be3732bd7f11b5dc"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01554.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01554.txt",
+      "steps": 9375,
+      "sha256": "0258bce64533993b3f5827c44d8953f850cfc4014d0ee7d1fa57c31c32e9a306"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01611.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01611.txt",
+      "steps": 976,
+      "sha256": "80aef0309f7cc7bac359538188158336129b3e3946f0fa32cd941b9aed5d70c0"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01771.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01771.txt",
+      "steps": 3250,
+      "sha256": "5771e3659ee4c530cd29fc566cb0ed8ca8ba4291daa232cf5fcc0a31fbbd9eb9"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01773.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01773.txt",
+      "steps": 2750,
+      "sha256": "de525588d2d89a1dde04fb91a01607093bbd6268b0cb17cffad9ffa7f2b54371"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01791.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01791.txt",
+      "steps": 751,
+      "sha256": "b0ff72f63b0e5be5d9255d08b25a730ef46d23ef8475eefb5609e57b0d4ca3c3"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01799.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01799.txt",
+      "steps": 4000,
+      "sha256": "44e0f4391b2648cd1ce8f723744d59be1a4e0c05816625d60ecd52dcd6356a66"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01801.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01801.txt",
+      "steps": 3200,
+      "sha256": "2e1b071aac55319fade3c4dbf1d2eae07bfb8fad135ab56d369307f2569a7f76"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01810.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01810.txt",
+      "steps": 6464,
+      "sha256": "71a374a548e57b7b3a6fb1aed561b4baf1714621aa9afaaaede5602f07033605"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01811.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01811.txt",
+      "steps": 2950,
+      "sha256": "86f47e5bad2da5db2c34c29c4645438943d2979b1625179b82d0623d44dae2e8"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01817.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01817.txt",
+      "steps": 6912,
+      "sha256": "8d61ffa8df4d35c7c0d2add16e7a8032df48b84bfaef5486ba051a7bc6eabf59"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01823.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01823.txt",
+      "steps": 2500,
+      "sha256": "b9562c221933c79f6383933488b251edf80f7c4dde90e7e6a52fbe698739fd1b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01827.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01827.txt",
+      "steps": 2000,
+      "sha256": "d2659e809ef1eaa74be99fccb1fcb18881f95e6dde0676b1f09acb1979a80151"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01828.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01828.txt",
+      "steps": 2950,
+      "sha256": "e50929ee15487a19b044390190242f84e03536f826421bd8416057e03fdddeab"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA01833.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA01833.txt",
+      "steps": 3392,
+      "sha256": "973a743f3a58d2367b1d4467bd4a97c93de45dc8deafb697b9714e8d7d533a1a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02062.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02062.txt",
+      "steps": 9400,
+      "sha256": "3bfa01544bbb64a96b69d70eb1d7520ec56e9b49873e4380261b223d60de3a48"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02063.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02063.txt",
+      "steps": 7850,
+      "sha256": "e3f16dd4aa0573bc8500d6db8058480cce15e517e7f8d21e5504dd1ff7b4d15a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02065.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02065.txt",
+      "steps": 11900,
+      "sha256": "ec0123e6b95c16c4da51e95f1d12cf37cec0e5ddd5942d56d9f5a37ea2d23349"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02066.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02066.txt",
+      "steps": 9850,
+      "sha256": "36b2c6875c29d17fb288dc1fc0c2da5b9f9cd994c7aa580f682ca1ab2f96c505"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02069.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02069.txt",
+      "steps": 8700,
+      "sha256": "d362aa9d4f28be25e3056f12cc82218d9fe60bc5019e7ee6413ebc8f44a6fdc7"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02071.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02071.txt",
+      "steps": 10900,
+      "sha256": "c6c4eac1b9f169ae367a7286e6ee4e25de8502aef5f3cbad23c9907325bbf2c3"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02074.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02074.txt",
+      "steps": 8700,
+      "sha256": "7f9aea12c4aac565895d186680df412cd84c126b962182c151923247b88779bd"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02082.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02082.txt",
+      "steps": 9850,
+      "sha256": "abdac5c001a02650a6978aa2affadfb0b8857d502c29456fae0f2e2b7d93f2af"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02086.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02086.txt",
+      "steps": 9000,
+      "sha256": "876965bd19364c25073f70161016e42bf2c4836e326ff0b6ff58a0db80635579"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02108.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02108.txt",
+      "steps": 2500,
+      "sha256": "0237f27266fdbfe82ee15b8eb1de8ff165501162ad042ef23b21f15eef8a2cc1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02467.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02467.txt",
+      "steps": 3750,
+      "sha256": "f8055b208e51cca43ef550aae7974aa4bbe33390a1f5a3e21c2c6e5018b06dfb"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02523.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02523.txt",
+      "steps": 2048,
+      "sha256": "dc63b1591990e5dea2cb6ef688130a652da0ae6c832b0ec5bc467981a225ec5e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02606.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02606.txt",
+      "steps": 3750,
+      "sha256": "19b4b8dd0378b5f33151ffb058e0fe1e56ab08d5a44ce44bdf3972ab56b21372"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02611.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02611.txt",
+      "steps": 3750,
+      "sha256": "084191f8e76d3af8ffc24533f1abf0519d0cd8a885d0b03077a8fb6228e3b34e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02644.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02644.txt",
+      "steps": 3750,
+      "sha256": "e0b48e368c56725811fec360c5986eefdd033339aeea4aa5414b52d4929e00d2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02646.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02646.txt",
+      "steps": 3750,
+      "sha256": "184b790e05d2fc17c3fac5f40e853593ce3c38fdcec8aafa0409f2d7904684df"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02654.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02654.txt",
+      "steps": 4063,
+      "sha256": "86d962cf622e0fddbae8436ef850a89104170d1d43c8721780333e8383b859d1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02695.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02695.txt",
+      "steps": 8000,
+      "sha256": "9b48aeab1a18ca5b4fb9b964bf8fce6347ae7520b4112850d6bf0087fad620ed"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02696.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02696.txt",
+      "steps": 6500,
+      "sha256": "b16f745c376ddf3829ea56cf79ceae3dc095c83c870440986ac06773ee9ec65a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02713.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02713.txt",
+      "steps": 3750,
+      "sha256": "1a5a5a8642557416ee391a88d038ca7963b50d1e80ef8f5077bd25a989e2af67"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02723.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02723.txt",
+      "steps": 3600,
+      "sha256": "1017e767f6f7ed780585fc71d94dbd99354ebd59220529dec5d65ce4bf5e4543"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02733.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02733.txt",
+      "steps": 4450,
+      "sha256": "c7829643a17bc7c3a2f2829b49c160b610b8e902c1f1940470050cd92aae188c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02740.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02740.txt",
+      "steps": 2900,
+      "sha256": "e1efd1894d44c45de1d468a4b62acc45eb3092d034653432118fdeb899368687"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02746.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02746.txt",
+      "steps": 5375,
+      "sha256": "88ef2dcd150c718415a68d49fae6115a744049f3e2329e0b365b972e1a04c8d9"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02756.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02756.txt",
+      "steps": 8938,
+      "sha256": "53d8d00683caef960eed422a083be2520b2af97a29d4f9349f8547d59315dbfb"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02766.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02766.txt",
+      "steps": 2850,
+      "sha256": "8815ca26629b0c7ed654dab8dc79365a3289c5ddb0df5859ed08f540901e87a0"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02777.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02777.txt",
+      "steps": 2600,
+      "sha256": "05582ec2e59066c73eab7830cf0561fdcee79a9e3d29c5548e2202f8e4897b55"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02811.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02811.txt",
+      "steps": 2600,
+      "sha256": "9d4ad9ae7074bc0bf66a4825c254154d098a70a2232a56b1cf01208603ef143f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02838.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02838.txt",
+      "steps": 4500,
+      "sha256": "e5b7e1304dcad1d3aeef7cab4c79de09e4ebe86e1d418922f94cc82d7cfc306e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02881.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02881.txt",
+      "steps": 3800,
+      "sha256": "b2adef30aa06d06e8ca2414b9c9731b058727909fd59ed1d4ddcf77fa83191af"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02888.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02888.txt",
+      "steps": 4150,
+      "sha256": "f0d7b0c4df7287becbf682a4e732882a5816954dc2a8d821c1cbcba877cb50c1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02891.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02891.txt",
+      "steps": 3950,
+      "sha256": "dbfea5e06190db66b6200f214c39e4aae446a529f69778df02fd89810e0abd92"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA02897.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA02897.txt",
+      "steps": 4375,
+      "sha256": "b900f2395dc2d7b2976fc089e579d2d3b0571e66e291bcdf9c49b1f18f0ce1c5"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA03782.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA03782.txt",
+      "steps": 4150,
+      "sha256": "8d6ef3a2c43759be907e6cbbcce5419edd07ee2fa5cb02aa473147fe89d1d0e2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA03796.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA03796.txt",
+      "steps": 3000,
+      "sha256": "a059d712a66135fb76ae3390c3e4319ef87c67bfa88c4c36048c1566e7b1f5c7"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA03806.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA03806.txt",
+      "steps": 2450,
+      "sha256": "7b39aa6f748c9b11bb2c22ce98fdfcc8f3cc248d95ab4248474ade06f9534b42"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA03810.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA03810.txt",
+      "steps": 3300,
+      "sha256": "8a7b3cce61a4bf1331b55ac7c3fd4e728eacf4b22546438904f753a63d1808a9"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA03812.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA03812.txt",
+      "steps": 3600,
+      "sha256": "a4a8d64dd416afc37ee7fc5dc76e1e91c43d39fdfd32afd99684cd3c09d985b2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA03970.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA03970.txt",
+      "steps": 2850,
+      "sha256": "f8d9a3abad21cff23e6acc79fc4e71a3ec0adea1b3280d319ec67ef1e5ffe6ab"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA04428.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA04428.txt",
+      "steps": 6950,
+      "sha256": "6f4f1a4351aafd22802c82a879523f6046ca3915266dbc606c4fe84f870e2de7"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA04436.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA04436.txt",
+      "steps": 6950,
+      "sha256": "53b28e33dfcead0219d7f94557d4cc957dfd74cb691679c47e583cf6ae6bf0c5"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA04943.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA04943.txt",
+      "steps": 4475,
+      "sha256": "6821f0317cb640f55d7a2175baf345535f2b0a8c7186c3432af55dbe1b0d96f4"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05075.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05075.txt",
+      "steps": 7400,
+      "sha256": "c27b1ce40d1cbefd42fef7ae3a05aa397562dbfe02c1f73220b6e55c2a226506"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05081.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05081.txt",
+      "steps": 12650,
+      "sha256": "762cffeef4f0770f4880851ec70a5cd59c8c2cea003ee21d8fdfe20d66f4fdf6"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05110.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05110.txt",
+      "steps": 7950,
+      "sha256": "e9cb40635147583c183872ef050e58d9bf8b3644b2e0681d6399a9260d7fd613"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05125.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05125.txt",
+      "steps": 2425,
+      "sha256": "b23534f2a08342298d67f446e10c2a1015a4309f7124e92239cc2ddc64c9ea8f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05198.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05198.txt",
+      "steps": 3475,
+      "sha256": "2e41fa80e1a50239250c13f19c6a13085ae38e15f2fb6afe1739035ce97dfef9"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05299.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05299.txt",
+      "steps": 2575,
+      "sha256": "26664dc4dd98a3f31953ee08a965b49635d17ea83e2af61493c8faa48eedb768"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05311.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05311.txt",
+      "steps": 8300,
+      "sha256": "a92e356d3bef3cd33982737e5f5eb1289a0147238a19db05f583017565ba8c51"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05352.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05352.txt",
+      "steps": 3425,
+      "sha256": "6c9e3608482fac4d97c17da382107269876ad68a78ad55713078a55733cd46f9"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05364.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05364.txt",
+      "steps": 1500,
+      "sha256": "cf2dd8dc88dfcb9bcd751eda63be1ac00fdd5e1ef99697f6c75620a6b676fb28"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05365.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05365.txt",
+      "steps": 1500,
+      "sha256": "9d79d0449cdfc1ac40baf27ca10d74d87346faa25b3c8cfbb5be949912724105"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05368.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05368.txt",
+      "steps": 3450,
+      "sha256": "c4e99c23548553b05c5507d41dee1d279e0cd17435f99b40d0db9755f9fe44cd"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05406.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05406.txt",
+      "steps": 1500,
+      "sha256": "fd60310dee5e34b393fbe1b80ccfe3a4e622120c27a3cf8697bbd3d62a90be3c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05423.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05423.txt",
+      "steps": 7300,
+      "sha256": "f1f7bfcd075582d091d45b38b77ff4a989acc6a7c6bee215c99371b97b188e01"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05496.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05496.txt",
+      "steps": 1550,
+      "sha256": "cc110c5ce6ac068d2bd7b80a826ecb2fc88d0053633e3526873e3b1432f00692"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05530.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05530.txt",
+      "steps": 6300,
+      "sha256": "d268359c1516b884c6d939004d48c3a49ad3a0ce37296eefa28371048c68409f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05693.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05693.txt",
+      "steps": 4500,
+      "sha256": "941cbe352acdb712877a76952936e993b8b3dff6813bd7be27477b54c5715a3b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05697.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05697.txt",
+      "steps": 4625,
+      "sha256": "f8d9e2a92963b02a8bc4da934a4a26eedeec195f53c1b105d4572c0e3da2b5c3"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05701.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05701.txt",
+      "steps": 3925,
+      "sha256": "a39acf8fc1cf8d9cba0c8fb9df6c7398418be92293f7f1bf72658b251e21e856"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05713.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05713.txt",
+      "steps": 7500,
+      "sha256": "79d86095c36da62d06883851a8d574563f27ac3f76905fe5152fdda222926b46"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05714.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05714.txt",
+      "steps": 7500,
+      "sha256": "a4bad9db389e1cae83673fc0e08b33eb7e1b94372b07acf3101bf745a1bce77c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05717.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05717.txt",
+      "steps": 5575,
+      "sha256": "7316842f00692389a3a43254cf7f53cb38eb0b15a09c6febcdb24bf623389c5d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05736.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05736.txt",
+      "steps": 6025,
+      "sha256": "4979f21a6e251e137dcd6e0ef2d1f37e391f0c12e2eeca9bb35f74b50e0be641"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05769.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05769.txt",
+      "steps": 7500,
+      "sha256": "b2ac0958f2735b1c4a61f1eb1b0017a4794a5a9a199b1bc122236101b104e09d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05823.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05823.txt",
+      "steps": 6500,
+      "sha256": "50895a7b5584562c850fcf8be4dbfec80a16df92fce55d750762a5a1c9002c2c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05860.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05860.txt",
+      "steps": 5833,
+      "sha256": "114bffd8c444e335857955b7d06fd0483a2a1b14dd209f69bbdb723f4a9446bb"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05868.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05868.txt",
+      "steps": 6150,
+      "sha256": "52620b7972fabda5267a84737f25ecef4638caab9ab3069a3ff05157c8f2d5e6"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05879.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05879.txt",
+      "steps": 6900,
+      "sha256": "1f9697231c6176f802ed8dbf93d7d9b79b3415032db627bf529245732a79a967"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05899.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05899.txt",
+      "steps": 3650,
+      "sha256": "9b16b77c4c736ef9acd3e7a439ef6a0e8209e1c5007b21ac6a79423d4ee1305e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05902.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05902.txt",
+      "steps": 4500,
+      "sha256": "18e654a2c133a05d5a5596293b2348ea2a5df183487c6382c3c60835c86c8b5b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05926.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05926.txt",
+      "steps": 5300,
+      "sha256": "92a415088b3af1ae24d77f9d90b66b5143f6c3da7884d022514cc8e90d48ac75"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05968.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05968.txt",
+      "steps": 7543,
+      "sha256": "e9cded59cabe94b609e66dcf76aa6cda2287d0ae6682560bbc3e12b0502070c5"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA05999.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA05999.txt",
+      "steps": 3000,
+      "sha256": "4bd0c327b5f0b0e86fde747cfa6de0316ef4da919c69c50dc4b46914499d6f78"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06036.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06036.txt",
+      "steps": 7604,
+      "sha256": "aaa3bf2d55b05c7078feea3621187536f7e808fc1c97bfa5eb291c503af3a48a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06163.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06163.txt",
+      "steps": 3000,
+      "sha256": "f08274cd4e038011642285755ce8ede4ed85e5c4e8a7b66821d017d924652c3a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06182.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06182.txt",
+      "steps": 3000,
+      "sha256": "d92468e583ef1468ebfd3708e9819395b816b11c2f83151c5986874b09a7e77c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06196.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06196.txt",
+      "steps": 3000,
+      "sha256": "a2250235456748aadc89240e407c7f29f96c15d46c1aebcda3bf1892c4a1dbd8"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06199.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06199.txt",
+      "steps": 9650,
+      "sha256": "74fc6a86435fec816545592e3b2062523e0a71683b1e0206d8248088c88132b7"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06202.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06202.txt",
+      "steps": 7600,
+      "sha256": "433403cee8f65cb2553209b70e9bd806e901968a66b5ad2d7a64490fb32d937e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06226.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06226.txt",
+      "steps": 3813,
+      "sha256": "6208e2474ea38b0a2c0fa7bd6464a0475a287c74466d4f1ea9ee1abaa6589ac4"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06231.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06231.txt",
+      "steps": 3000,
+      "sha256": "75b072a61187880a1e827c52e7b772bc2d290bc73458d971b3f3d09d28bdda42"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06303.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06303.txt",
+      "steps": 7900,
+      "sha256": "8cc93e277ab6f59ecaab8b602ad988087032a40fda1b84ab3e2823e93570f7b3"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06320.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06320.txt",
+      "steps": 3152,
+      "sha256": "11feadffa68ec84afff6e9d97943a9726e141071142fd6bb82f4a13ef1c1081f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06321.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06321.txt",
+      "steps": 3000,
+      "sha256": "248645fd0b5af4810de342c7e096c45262ec4e5905f8a627843fc8c0940dd73a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06322.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06322.txt",
+      "steps": 3000,
+      "sha256": "73cdd944fd741741fe07075fcc8e22152a88861fbe45a13bf28c5baaf21b033b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06339.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06339.txt",
+      "steps": 7850,
+      "sha256": "e5b485b6e18d3c0b53afaed7cd632b2282b81d88425c6aa06349cd5328233135"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06348.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06348.txt",
+      "steps": 3000,
+      "sha256": "492e6d834aef62f7a284fb6b47825f3d3e3d90e9b3cfe38bc5d34dda345ea5b2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06385.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06385.txt",
+      "steps": 3000,
+      "sha256": "9a1d77e2accba9f71b670ce0ee60c0b5e55a85df471a55a94df5e868438e9759"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06395.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06395.txt",
+      "steps": 3000,
+      "sha256": "6410d7a357dae693afb9aaff603b34359577981d15d2defd8d7ea676df025d3d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06409.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06409.txt",
+      "steps": 9700,
+      "sha256": "469ad7712a18f704031383869190cf40faaefbed45ca6375e2f3d74ab9f80d6c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06447.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06447.txt",
+      "steps": 6000,
+      "sha256": "397250acdcbb1850379f7ef9c63814ee6d0031160946a914bc61fbb9275dffe1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06449.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06449.txt",
+      "steps": 6000,
+      "sha256": "9ad7a91270b3e71337d96784130a22d210180a82885e43d91c14d1a7259aedbc"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06501.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06501.txt",
+      "steps": 3000,
+      "sha256": "1f7a25ed09afc104e884e5bbf464a1b220df618d9f725e0e54d795596ad5a166"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06527.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06527.txt",
+      "steps": 6000,
+      "sha256": "95ea587390a6a0bc3514de261c785ccbeca24f342e9247af1c7b3a890851963a"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06537.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06537.txt",
+      "steps": 1500,
+      "sha256": "2f6acc8a320710edae0557cc37fe439138d00ccbce421d95ba273a5d8dd2a12b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06556.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06556.txt",
+      "steps": 6850,
+      "sha256": "917bace3310de8b14cdccb40a0bf87ea1f9bc304cdf0718ecd630d13c16ef244"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06558.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06558.txt",
+      "steps": 6900,
+      "sha256": "257b3866bccefeb1dd0db8fde446f688edc943b6138319a0793d3b23ec6b6134"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06567.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06567.txt",
+      "steps": 6000,
+      "sha256": "e1295518406e75d82ffe0731fafd4bfc6b87f914e989ee3cc1b56e1c3c5921f1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06634.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06634.txt",
+      "steps": 12150,
+      "sha256": "cce16cc972ba1f86abbebb62b0914344c55ecac4b38c35dae991a6f65daa6f91"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06635.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06635.txt",
+      "steps": 7200,
+      "sha256": "6b6b8b56dd9303823b9613f5237fff31fad7c9605182785e11e5cf87c92060ac"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06636.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06636.txt",
+      "steps": 10600,
+      "sha256": "b1610c8e263e766ed998cd8dedd937caa9cf1e7a9675bcdf64ad2c3053b0387d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06649.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06649.txt",
+      "steps": 1975,
+      "sha256": "7819a9ccd9d626ba860fa8ab9ae3d449fbd619bfe364258928028f000ee0e8f1"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06655.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06655.txt",
+      "steps": 7800,
+      "sha256": "fb3f2f2a7efed7d76e50fbbcc4df94a28144b1b7738b2ffccae0f1765df79c29"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06680.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06680.txt",
+      "steps": 6000,
+      "sha256": "d26c0a73930fce0fa691e34af852ba45a53bb288e640297ff586cebfdf89c721"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06681.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06681.txt",
+      "steps": 6000,
+      "sha256": "6f0fd621ccedea24da325eb3fd6c3720294e415e581e6649b06413fd4469292f"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06714.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06714.txt",
+      "steps": 6600,
+      "sha256": "dd8d74d2e3fe1bc572034338e2fb74b7fcb754d6f76abc968e15f36fb5e0219b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06757.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06757.txt",
+      "steps": 1500,
+      "sha256": "4a85275463874bfa3d1394f250f1c4291b8fe0f66a1c23678525870b8dcdcd16"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06768.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06768.txt",
+      "steps": 6000,
+      "sha256": "5a07bcedb8c952fd41069f21583dabf65703c2a8bbe3dbc418a62e25d3cc0c0e"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06800.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06800.txt",
+      "steps": 12000,
+      "sha256": "5345c65442f55cb42174837d2d99ce1c677406eb809274473f05d888a1a20ecc"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06833.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06833.txt",
+      "steps": 1725,
+      "sha256": "c4f27f064fbba33702814a3a4bbfadf91b0bf8ecc75637028e1312d282fa7d99"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06842.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06842.txt",
+      "steps": 8800,
+      "sha256": "6225c8c7aef2a48fd5853c14f775ac1d5b3bac77bf69f250a533abf1d4ee8391"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06898.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06898.txt",
+      "steps": 1875,
+      "sha256": "9d30b4edcd050df0962bf424a1e427b55c09030cd2c2890fa24aa1e3a5378c6d"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06899.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06899.txt",
+      "steps": 1875,
+      "sha256": "3a3a3111f644707cbb27ad775bb56b06f6c3e2b0564efd2f6b9783913cb2d248"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06906.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06906.txt",
+      "steps": 5337,
+      "sha256": "c2580e231e59ffc526a5d20bb2ed47832c6b15e666551ac45f0bee3b526e1b30"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06931.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06931.txt",
+      "steps": 7500,
+      "sha256": "f18235b06dccfcefa25c6211ad805c5b7fdb4e01800aacfbbc71961405aa0244"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06939.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06939.txt",
+      "steps": 3700,
+      "sha256": "d66c619356e0eade2581a3a5cb9096238559fd2f7f429f25e68c30da90cc2930"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06952.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06952.txt",
+      "steps": 7500,
+      "sha256": "e06c1f98e5c37644a1ab20e69db594d98c94a9a330918a6f0a44bf6bfcbfd8c4"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06957.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06957.txt",
+      "steps": 1875,
+      "sha256": "96494b49b6c02595bfd0dfb9f46357d32c0fe7067b2c73b5ab97744ade4f8eee"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA06962.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA06962.txt",
+      "steps": 3523,
+      "sha256": "16706cb6681e3264f0ce9c67887ce6db764043fd76954b3666ed65aebc28729b"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA08095.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA08095.txt",
+      "steps": 5000,
+      "sha256": "77f8a1a399010f59cfd245643c11be1fcf46a4e746904208b3b981fb7cca77a2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA08465.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA08465.txt",
+      "steps": 6203,
+      "sha256": "1de5d1fc725f00a1a09ff8cbd7029228fcb3d7254b4b926b813f231bb48d5cd2"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NGA08475.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NGA08475.txt",
+      "steps": 6497,
+      "sha256": "c4ca2ba2a1b453418e22acfda64005aeffb74cca787f59b81e1af28760a1bbdd"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR0.9_3.txt",
+      "split": "train",
+      "path": "data/TUL-EP-EQ/train/processed_Job-tushuguan@NR0.9_3.txt",
+      "steps": 2695,
+      "sha256": "f022163fe227e7c37afe4147aa75f6abb8a5428c697fc5a7c72818f1c748677c"
+    },
+    {
+      "filename": "processed_Job-tushuguan@AW0.9_2.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@AW0.9_2.txt",
+      "steps": 1502,
+      "sha256": "0b086f48637b0ea500561bbb21198066c227bf498904c0bd1c3efb672dbd5938"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR0.9_4.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR0.9_4.txt",
+      "steps": 2950,
+      "sha256": "79767420f9c95baca82523520a6e9b78b66cbd0213e596bfc5672a7b8c00a4df"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR0.9_5.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR0.9_5.txt",
+      "steps": 2434,
+      "sha256": "03cf3d737fe36a399416c4c15bb6107e396b56338697fdebd855edc1ddde75e4"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR0.9_6.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR0.9_6.txt",
+      "steps": 3525,
+      "sha256": "b0aa447ca49590c369cf7cca1070d09727c56307e8c9974761920f4300afc0a9"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR0.9_7.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR0.9_7.txt",
+      "steps": 3163,
+      "sha256": "165afd2681c0c4d4609a50799e3e0fa70c93219bca0eb34a10814f472fa1bf72"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR1.1_3.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR1.1_3.txt",
+      "steps": 1951,
+      "sha256": "616a513213c8d69361a2e70157dbe8c6d7479307ee396c0d2241441e83951689"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR1.1_4.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR1.1_4.txt",
+      "steps": 3800,
+      "sha256": "d80403de51b1dbfde66f2ec5e0e2bd6b147b21e1b1c7e26b63e5f75137ecad00"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR1.1_5.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR1.1_5.txt",
+      "steps": 3617,
+      "sha256": "de7f8902ef69804a8ec3e6f95ebcb5ee58dbfb5ed77b9ebf519c524b07ef24f5"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR1.1_6.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR1.1_6.txt",
+      "steps": 3960,
+      "sha256": "4d45e5993ede6b4c0c247cde1313c6394de22034e4937bd04c91b502dbc32b97"
+    },
+    {
+      "filename": "processed_Job-tushuguan@NR1.1_7.txt",
+      "split": "validation",
+      "path": "data/TUL-EP-EQ/validation/processed_Job-tushuguan@NR1.1_7.txt",
+      "steps": 3827,
+      "sha256": "7f3951f9d760cbc1fc69665b5b228c206de3f0ef1bf045c72b715ad660f5ef8c"
+    }
+  ]
+}
